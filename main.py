@@ -9,8 +9,12 @@ while True:
         todo.append(input())
     if action == 2:
         print("Type the id of the item you want to delete")
-        todo
-        del todo[int(input())]
+        try:
+            todo
+            del todo[int(input())]
+        except ValueError:
+            print("Operation Cancel, Wrong input")
+  
     if action == 3:
         print("Here is your list")
         print(todo)
